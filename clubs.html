@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>社团与青春 · 课堂之外的热爱 | 喻园日记</title>
+  <meta name="description" content="华中科技大学的社团与校园活动：科技竞赛、文艺演出、体育赛事与志愿服务，在课堂之外把热爱做成一件事。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* 本页专属：活动月历 */
+    .calendar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; }
+    .cal {
+      background: var(--paper-2);
+      padding: 22px 20px 24px;
+      transition: background 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .cal:hover { background: #fff; }
+    .cal__m { font-family: var(--serif); font-size: 13px; letter-spacing: 0.18em; color: var(--gold); }
+    .cal__t { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 6px 0 8px; line-height: 1.4; }
+    .cal__d { font-size: 13.5px; color: var(--ink-soft); line-height: 1.8; }
+    @media (max-width: 900px) {
+      .calendar { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 620px) {
+      .calendar { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav nav--ghost">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">喻</span>
+        <span class="brand__text">
+          <span class="brand__name">喻园日记</span>
+          <span class="brand__sub">HUST Campus Life</span>
+        </span>
+      </a>
+      <nav class="nav__links">
+        <a class="nav__link" href="index.html">首页</a>
+        <a class="nav__link" href="life.html">校园生活</a>
+        <a class="nav__link" href="food.html">舌尖喻园</a>
+        <a class="nav__link" href="study.html">学在喻园</a>
+        <a class="nav__link" href="scenery.html">风物志</a>
+        <a class="nav__link is-active" href="clubs.html">社团活动</a>
+      </nav>
+      <button class="nav__toggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <img src="images/club.jpg" alt="校园草坪上的社团招新与音乐舞台">
+    <div class="page-hero__inner">
+      <div class="crumb"><a href="index.html">首页</a><span>/</span><span>社团活动</span></div>
+      <h1 class="page-hero__title">社团与青春</h1>
+      <p class="page-hero__desc">
+        课堂教你如何解题，社团教你怎么和一群人在一件事上死磕。
+        在这里，热爱是一种可以被看见的东西。
+      </p>
+    </div>
+  </section>
+
+  <!-- 引子 -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">01</span>
+            <span class="chapter__en">Beyond Class</span>
+          </div>
+          <h2 class="h2">一百个社团，<br><em>一百种活法</em></h2>
+          <p class="lead" style="margin-top:26px">
+            九月的招新季，操场边会摆满帐篷。传单塞到你手里，学长学姐笑着说：
+            "来试试嘛，不耽误学习的。"
+          </p>
+          <div class="prose" style="margin-top:22px">
+            <p>
+              有人加入了机器人队，在实验室里焊到凌晨；有人进了合唱团，
+              每周三晚上在活动室排练；有人做了志愿者，去社区给孩子补课。
+            </p>
+            <p>
+              这些事都不会写进成绩单，但它们会写进你这个人里——
+              在你第一次独立组织一场活动、第一次在台上讲完一段话之后。
+            </p>
+          </div>
+          <div class="chips" style="margin-top:26px">
+            <span class="chip">科技</span>
+            <span class="chip">文艺</span>
+            <span class="chip">体育</span>
+            <span class="chip">公益</span>
+            <span class="chip">实践</span>
+          </div>
+        </div>
+        <figure class="split__media reveal" data-d="1">
+          <img src="images/club_fair.jpg" alt="社团招新现场：白色帐篷围成一圈，一名学生抱吉他唱歌，同学坐在草地上">
+          <figcaption>招新季 · 草坪上围坐的一圈人</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分类 tabs -->
+  <section class="section section--paper2">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">02</span>
+            <span class="chapter__en">Categories</span>
+          </div>
+          <h2 class="h2">四种热爱，<em>四种聚在一起的理由</em></h2>
+        </div>
+        <p class="reveal" data-d="1">类型不同，但内核相似：找到同类，然后一起把事做完。</p>
+      </div>
+
+      <div data-tabs class="reveal">
+        <div class="tabs">
+          <button class="tab is-on">科技类</button>
+          <button class="tab">文艺类</button>
+          <button class="tab">体育类</button>
+          <button class="tab">公益与实践</button>
+        </div>
+
+        <div class="tab-panel is-on">
+          <div class="split">
+            <div>
+              <h3 class="h3">把想法做成能跑的东西</h3>
+              <div class="prose" style="margin-top:14px">
+                <p>
+                  机器人、智能车、程序设计、电子设计……这些队伍有一个共同点：
+                  从零开始，做到能上场。
+                </p>
+                <p>
+                  备赛的几个月，作息会被彻底打乱。调不通的模块、跑飞的参数、
+                  凌晨三点的调试记录，最后都会变成赛场上的那几分钟。
+                </p>
+                <div class="chips" style="margin-top:20px">
+                  <span class="chip">机器人队</span>
+                  <span class="chip">智能车队</span>
+                  <span class="chip">程序设计</span>
+                  <span class="chip">电子设计</span>
+                </div>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/lab.jpg" alt="实验室里调试机器人的学生">
+            </figure>
+          </div>
+        </div>
+
+        <div class="tab-panel">
+          <div class="split">
+            <div>
+              <h3 class="h3">在台上，把心跳调到同一个频率</h3>
+              <div class="prose" style="margin-top:14px">
+                <p>
+                  合唱团、话剧社、乐队、舞蹈队。排练是一件很枯燥的事，
+                  但所有人一起重复一个小节的时候，会有一种奇妙的整齐感。
+                </p>
+                <p>
+                  演出结束后，谢幕的那一刻，灯光很亮，掌声很响，
+                  你会突然明白自己为什么愿意练那么久。
+                </p>
+                <div class="chips" style="margin-top:20px">
+                  <span class="chip">合唱团</span>
+                  <span class="chip">话剧社</span>
+                  <span class="chip">乐队</span>
+                  <span class="chip">摄影协会</span>
+                </div>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/club.jpg" alt="户外音乐演出">
+            </figure>
+          </div>
+        </div>
+
+        <div class="tab-panel">
+          <div class="split">
+            <div>
+              <h3 class="h3">跑起来，身体比脑子先诚实</h3>
+              <div class="prose" style="margin-top:14px">
+                <p>
+                  篮球、足球、羽毛球、龙舟、跑步。傍晚的球场永远不够用，
+                  球场边的水瓶排成一排，是青春最具体的注脚。
+                </p>
+                <p>
+                  校运会是一年里最热闹的几天。看台上喊到嗓子哑，
+                  跑道上的最后一百米，所有人都在替你用力。
+                </p>
+                <div class="chips" style="margin-top:20px">
+                  <span class="chip">篮球</span>
+                  <span class="chip">足球</span>
+                  <span class="chip">龙舟队</span>
+                  <span class="chip">跑步协会</span>
+                </div>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/stands.jpg" alt="跑道与看台：白色顶棚、成排座椅，几名学生正沿着弯道走">
+            </figure>
+          </div>
+        </div>
+
+        <div class="tab-panel">
+          <div class="split">
+            <div>
+              <h3 class="h3">把时间给别人的时候，也在给自己</h3>
+              <div class="prose" style="margin-top:14px">
+                <p>
+                  支教、社区服务、赛会志愿、科普讲解。这些事不产出分数，
+                  但会让人第一次意识到：自己是可以帮上忙的。
+                </p>
+                <p>
+                  很多年后回想，最清楚的往往不是某次考试，
+                  而是某个孩子抬头说"我懂了"的那个瞬间。
+                </p>
+                <div class="chips" style="margin-top:20px">
+                  <span class="chip">支教</span>
+                  <span class="chip">赛会志愿</span>
+                  <span class="chip">社区服务</span>
+                  <span class="chip">科普讲解</span>
+                </div>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/wutong.jpg" alt="校园里的林荫道">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深色强调块 -->
+  <section class="section section--ink">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no" style="color:var(--gold-soft);border-color:var(--gold-soft)">03</span>
+            <span class="chapter__en" style="color:rgba(244,241,233,0.5)">Sports Meet</span>
+          </div>
+          <h2 class="h2" style="color:#fff">运动会那两天，<em style="color:var(--gold-soft)">全校都在喊</em></h2>
+          <p class="lead" style="margin-top:24px;color:rgba(244,241,233,0.86)">
+            看台上坐满了人，鼓声一阵接一阵。有人举着院旗绕场跑，
+            有人在终点线前张开手臂等自己的室友。
+          </p>
+          <div class="prose" style="margin-top:20px">
+            <p style="color:rgba(244,241,233,0.66)">
+              平时再安静的人，这两天也会喊到嗓子发哑。
+              名次其实没那么重要，重要的是——有人和你站在同一边。
+            </p>
+          </div>
+        </div>
+        <figure class="split__media reveal" data-d="1">
+          <img src="images/track.jpg" alt="田径场：红色跑道与绿茵场，围栏外是成排的楼群">
+          <figcaption style="color:rgba(255,255,255,0.85)">田径场 · 一年里最热闹的几天</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动月历 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">04</span>
+            <span class="chapter__en">Year Calendar</span>
+          </div>
+          <h2 class="h2">一年，<em>这样热闹地过完</em></h2>
+        </div>
+        <p class="reveal" data-d="1">校园的节奏由这些节点串起来，像一串被点亮的灯。</p>
+      </div>
+
+      <div class="calendar reveal">
+        <div class="cal">
+          <div class="cal__m">SEP · 九月</div>
+          <div class="cal__t">社团招新</div>
+          <p class="cal__d">操场边摆满帐篷，传单和笑容一起递过来。这是认识新朋友最快的季节。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">OCT · 十月</div>
+          <div class="cal__t">校运动会</div>
+          <p class="cal__d">开幕式、院旗、接力赛。看台上的加油声能传到操场另一头。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">NOV · 十一月</div>
+          <div class="cal__t">社团文化节</div>
+          <p class="cal__d">一周的演出与展览，把一整年的排练成果摆出来给人看。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">DEC · 十二月</div>
+          <div class="cal__t">迎新晚会</div>
+          <p class="cal__d">灯光、合唱、掌声。散场后一群人挤在后台合影，妆都花了。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">MAR · 三月</div>
+          <div class="cal__t">玉兰季</div>
+          <p class="cal__d">花开了，摄影协会最忙的时候。整条路都是举着相机的人。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">APR · 四月</div>
+          <div class="cal__t">校园马拉松</div>
+          <p class="cal__d">不追求成绩，只求跑完。补给站的志愿者比选手还热情。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">MAY · 五月</div>
+          <div class="cal__t">毕业季前奏</div>
+          <p class="cal__d">拍照、聚餐、把想说的话说完。梧桐道突然变得很珍贵。</p>
+        </div>
+        <div class="cal">
+          <div class="cal__m">JUN · 六月</div>
+          <div class="cal__t">毕业与告别</div>
+          <p class="cal__d">行李箱滚过宿舍楼下的声音，是一年中最轻也最重的声响。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 收尾 -->
+  <section class="section section--tight section--paper2">
+    <div class="container container--narrow">
+      <div class="quote reveal">
+        <p class="quote__text">
+          "在这里，你会遇见一群很奇怪的人——<br>他们愿意为一件没有回报的事，认真地熬很多个夜。"
+        </p>
+        <p class="quote__from">—— 喻园日记 · 第五章手记</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px" class="reveal">
+        <a class="btn btn--dark" href="index.html">回到首页 <span class="btn__arrow">→</span></a>
+        <a class="btn btn--ghost" href="scenery.html" style="border-color:var(--line);color:var(--ink-soft)">再看风物志</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark">喻</span>
+            <span class="brand__text">
+              <span class="brand__name">喻园日记</span>
+              <span class="brand__sub">HUST Campus Life</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            一份关于华中科技大学校园生活的图文记录。<br>
+            湖北 · 武汉 · 珞喻路 1037 号
+          </p>
+        </div>
+        <div>
+          <h4>章节</h4>
+          <div class="footer__links">
+            <a href="life.html">校园生活</a>
+            <a href="food.html">舌尖喻园</a>
+            <a href="study.html">学在喻园</a>
+          </div>
+        </div>
+        <div>
+          <h4>更多</h4>
+          <div class="footer__links">
+            <a href="scenery.html">风物志</a>
+            <a href="clubs.html">社团活动</a>
+            <a href="index.html">返回首页</a>
+          </div>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <p class="footer__desc" style="margin-top:0">
+            网页设计与制作：个人作业作品<br>
+            使用 HTML / CSS / JavaScript 手写完成<br>
+            配图：校园实拍 + AI 生成示意
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 喻园日记 · 课程作业</span>
+        <span>Designed &amp; Built with HTML · CSS · JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

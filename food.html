@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>舌尖喻园 · 食堂与烟火气 | 喻园日记</title>
+  <meta name="description" content="华中科技大学的食堂与武汉味道：热干面、豆皮、小笼包、排骨藕汤，以及深夜里最治愈的那一碗。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* 本页专属：菜单列表 */
+    .menu { border-top: 1px solid var(--line); }
+    .menu__row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: baseline;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line-soft);
+      transition: padding-left 0.35s var(--ease);
+    }
+    .menu__row:hover { padding-left: 8px; }
+    .menu__name { font-family: var(--serif); font-size: 18px; font-weight: 600; }
+    .menu__name small {
+      display: block;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 400;
+      color: var(--ink-mute);
+      letter-spacing: 0.06em;
+      margin-top: 4px;
+    }
+    .menu__price { font-family: var(--serif); color: var(--gold); font-size: 15px; letter-spacing: 0.06em; }
+  </style>
+</head>
+<body>
+
+  <header class="nav nav--ghost">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">喻</span>
+        <span class="brand__text">
+          <span class="brand__name">喻园日记</span>
+          <span class="brand__sub">HUST Campus Life</span>
+        </span>
+      </a>
+      <nav class="nav__links">
+        <a class="nav__link" href="index.html">首页</a>
+        <a class="nav__link" href="life.html">校园生活</a>
+        <a class="nav__link is-active" href="food.html">舌尖喻园</a>
+        <a class="nav__link" href="study.html">学在喻园</a>
+        <a class="nav__link" href="scenery.html">风物志</a>
+        <a class="nav__link" href="clubs.html">社团活动</a>
+      </nav>
+      <button class="nav__toggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <img src="images/canteen_hall.jpg" alt="午间的学生食堂，长长的取餐窗口与排队的学生">
+    <div class="page-hero__inner">
+      <div class="crumb"><a href="index.html">首页</a><span>/</span><span>舌尖喻园</span></div>
+      <h1 class="page-hero__title">舌尖上的喻园</h1>
+      <p class="page-hero__desc">
+        在武汉读书，第一件要学会的事，是好好吃饭。
+        芝麻酱、藕汤、豆皮和小龙虾，构成了这座城市最温柔的一部分。
+      </p>
+    </div>
+  </section>
+
+  <!-- 引子 -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">01</span>
+            <span class="chapter__en">Morning</span>
+          </div>
+          <h2 class="h2">一碗热干面，<br><em>叫醒武汉</em></h2>
+          <p class="lead" style="margin-top:28px">
+            面条在沸水里烫十秒，捞起，淋上芝麻酱、萝卜丁、葱花和一点卤水，
+            筷子从底部挑起来，拌到每一根都油亮。
+          </p>
+          <div class="prose" style="margin-top:24px">
+            <p>
+              第一次吃热干面的人，多半会被"干"字劝退。但吃上三次，就会明白那种
+              芝麻香裹着碱水面的嚼劲，为什么能让一座城市上瘾。
+            </p>
+            <p>
+              食堂的早点窗口六点半就开了。赶早八的人端着纸碗边走边拌，
+              这大概是喻园最日常的一幕。
+            </p>
+          </div>
+        </div>
+        <div class="reveal" data-d="1">
+          <div class="quote" style="border-left-color:var(--blue)">
+            <p class="quote__text" style="font-size:clamp(17px,2vw,22px)">
+              "在武汉，没有什么事是一碗热干面解决不了的。<br>如果有，就再加一个蛋酒。"
+            </p>
+            <p class="quote__from">—— 一位本地同学的忠告</p>
+          </div>
+          <div class="note" style="margin-top:24px">
+            <span class="note__icon">※</span>
+            <p>
+              武汉的"过早"是一种文化：热干面、豆皮、面窝、糊汤粉、烧梅、蛋酒……
+              一个月不重样，是这座城市对早起的人最实在的奖励。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三餐 tabs -->
+  <section class="section section--paper2">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">02</span>
+            <span class="chapter__en">Three Meals</span>
+          </div>
+          <h2 class="h2">三餐，<em>各有各的仪式</em></h2>
+        </div>
+        <p class="reveal" data-d="1">食堂窗口的菜名朴素，却足够撑起一整天的力气。</p>
+      </div>
+
+      <div data-tabs class="reveal">
+        <div class="tabs">
+          <button class="tab is-on">早餐 · 过早</button>
+          <button class="tab">午餐 · 正餐</button>
+          <button class="tab">夜宵 · 加练</button>
+        </div>
+
+        <div class="tab-panel is-on">
+          <div class="split">
+            <div class="menu">
+              <div class="menu__row">
+                <span class="menu__name">热干面<small>芝麻酱要拌开，萝卜丁是灵魂</small></span>
+                <span class="menu__price">¥ 5</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">三鲜豆皮<small>糯米、肉丁、香菇，外皮煎到微焦</small></span>
+                <span class="menu__price">¥ 6</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">小笼包 / 汤包<small>咬破一个小口，先吸汤</small></span>
+                <span class="menu__price">¥ 7</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">蛋酒<small>米酒冲蛋花，甜得很温柔</small></span>
+                <span class="menu__price">¥ 4</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">豆浆 / 现磨<small>加糖或不加糖，是永恒的争论</small></span>
+                <span class="menu__price">¥ 2</span>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/noodle.jpg" alt="热干面特写：芝麻酱、萝卜丁与葱花">
+            </figure>
+          </div>
+        </div>
+
+        <div class="tab-panel">
+          <div class="split">
+            <div class="menu">
+              <div class="menu__row">
+                <span class="menu__name">排骨藕汤<small>湖北人的乡愁，粉藕炖到起沙</small></span>
+                <span class="menu__price">¥ 9</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">盖浇饭<small>一荤一素，浇汁拌饭最下饭</small></span>
+                <span class="menu__price">¥ 12</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">小炒窗口<small>现炒的锅气，排队也值得</small></span>
+                <span class="menu__price">¥ 14</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">清炒时蔬<small>绿叶菜是给熬夜的人的最后体面</small></span>
+                <span class="menu__price">¥ 4</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">一碗米饭 + 免费汤<small>食堂的汤，永远是热的</small></span>
+                <span class="menu__price">¥ 1</span>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/canteen.jpg" alt="食堂正餐：热干面、小笼包、盖浇饭与青菜">
+            </figure>
+          </div>
+        </div>
+
+        <div class="tab-panel">
+          <div class="split">
+            <div class="menu">
+              <div class="menu__row">
+                <span class="menu__name">一笼蒸饺<small>蘸一点红油，配一碗白粥刚好</small></span>
+                <span class="menu__price">¥ 6</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">小龙虾<small>夏天的限定快乐，吃到手指发红</small></span>
+                <span class="menu__price">时价</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">烧烤 / 卤味<small>加完班、写完代码，最好的安慰</small></span>
+                <span class="menu__price">¥ 10 起</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">关东煮<small>萝卜和鱼豆腐，永远先卖完</small></span>
+                <span class="menu__price">¥ 8</span>
+              </div>
+              <div class="menu__row">
+                <span class="menu__name">方便面 + 一根火腿肠<small>宿舍党的终极方案</small></span>
+                <span class="menu__price">¥ 5</span>
+              </div>
+            </div>
+            <figure class="split__media" style="box-shadow:var(--shadow-s)">
+              <img src="images/dumplings.jpg" alt="食堂的一笼蒸饺，配一碟红油蘸水">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 食堂地图 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">03</span>
+            <span class="chapter__en">Canteen Map</span>
+          </div>
+          <h2 class="h2">食堂地图：<em>去哪儿吃</em></h2>
+        </div>
+        <p class="reveal" data-d="1">
+          校园大，食堂多。每一片宿舍区都有自己的"主场"，也都有各自的口碑与传说。
+        </p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="images/canteen_hall.jpg" alt="早餐高峰的食堂窗口">
+            <span class="card__tag">人气 No.1</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">早餐圣地</h3>
+            <p class="card__text">
+              离宿舍最近的那一间，往往就是最好的那一间。六点半开门，七点是高峰，
+              想吃到刚出锅的豆皮，得比闹钟早起十分钟。
+            </p>
+            <div class="card__meta"><span>早餐 · 高峰 07:00</span><span>01</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1">
+          <div class="card__media">
+            <img src="images/study.jpg" alt="图书馆附近的用餐环境">
+            <span class="card__tag">性价比</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">自习党的食堂</h3>
+            <p class="card__text">
+              离图书馆和教学楼最近，饭菜出得快、座位多。考期最紧张的时候，
+              这里的人均用餐时间只有十二分钟。
+            </p>
+            <div class="card__meta"><span>正餐 · 翻台极快</span><span>02</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2">
+          <div class="card__media">
+            <img src="images/club.jpg" alt="夜晚的校园聚会">
+            <span class="card__tag">聚餐首选</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">社团聚餐的老地方</h3>
+            <p class="card__text">
+              有个小炒窗口，可以点一桌子菜。换届、比赛拿奖、期末结束，
+              都在这儿用一顿饭庆祝，吵吵闹闹，热气腾腾。
+            </p>
+            <div class="card__meta"><span>聚餐 · 人均 25</span><span>03</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结尾 -->
+  <section class="section section--tight section--paper2">
+    <div class="container container--narrow">
+      <div class="quote reveal">
+        <p class="quote__text">
+          "后来毕业很多年，最想念的不是哪道菜，<br>而是端着餐盘，在人声里找位子的那种热闹。"
+        </p>
+        <p class="quote__from">—— 喻园日记 · 第二章手记</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px" class="reveal">
+        <a class="btn btn--dark" href="study.html">下一章：学在喻园 <span class="btn__arrow">→</span></a>
+        <a class="btn btn--ghost" href="life.html" style="border-color:var(--line);color:var(--ink-soft)">回看校园生活</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark">喻</span>
+            <span class="brand__text">
+              <span class="brand__name">喻园日记</span>
+              <span class="brand__sub">HUST Campus Life</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            一份关于华中科技大学校园生活的图文记录。<br>
+            湖北 · 武汉 · 珞喻路 1037 号
+          </p>
+        </div>
+        <div>
+          <h4>章节</h4>
+          <div class="footer__links">
+            <a href="life.html">校园生活</a>
+            <a href="food.html">舌尖喻园</a>
+            <a href="study.html">学在喻园</a>
+          </div>
+        </div>
+        <div>
+          <h4>更多</h4>
+          <div class="footer__links">
+            <a href="scenery.html">风物志</a>
+            <a href="clubs.html">社团活动</a>
+            <a href="index.html">返回首页</a>
+          </div>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <p class="footer__desc" style="margin-top:0">
+            网页设计与制作：个人作业作品<br>
+            使用 HTML / CSS / JavaScript 手写完成<br>
+            配图：校园实拍 + AI 生成示意
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 喻园日记 · 课程作业</span>
+        <span>Designed &amp; Built with HTML · CSS · JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

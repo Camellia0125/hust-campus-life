@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学在喻园 · 图书馆、实验室与通宵 | 喻园日记</title>
+  <meta name="description" content="华中科技大学的学习日常：图书馆的灯、教学楼的长廊、实验室的数据，以及一群把难题当乐趣的年轻人。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* 本页专属：编号列表 */
+    .steps { counter-reset: s; display: grid; gap: 22px; }
+    .step { display: grid; grid-template-columns: 54px 1fr; gap: 18px; align-items: start; }
+    .step::before {
+      counter-increment: s;
+      content: "0" counter(s);
+      font-family: var(--serif);
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      padding-top: 4px;
+      border-top: 1px solid var(--gold);
+    }
+    .step h4 { font-family: var(--serif); font-size: 19px; font-weight: 600; margin-bottom: 6px; }
+    .step p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.9; }
+  </style>
+</head>
+<body>
+
+  <header class="nav nav--ghost">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">喻</span>
+        <span class="brand__text">
+          <span class="brand__name">喻园日记</span>
+          <span class="brand__sub">HUST Campus Life</span>
+        </span>
+      </a>
+      <nav class="nav__links">
+        <a class="nav__link" href="index.html">首页</a>
+        <a class="nav__link" href="life.html">校园生活</a>
+        <a class="nav__link" href="food.html">舌尖喻园</a>
+        <a class="nav__link is-active" href="study.html">学在喻园</a>
+        <a class="nav__link" href="scenery.html">风物志</a>
+        <a class="nav__link" href="clubs.html">社团活动</a>
+      </nav>
+      <button class="nav__toggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <img src="images/library_ext.jpg" alt="图书馆正面：米色石墙与檐下的行书「圖書館」题字">
+    <div class="page-hero__inner">
+      <div class="crumb"><a href="index.html">首页</a><span>/</span><span>学在喻园</span></div>
+      <h1 class="page-hero__title">学在喻园</h1>
+      <p class="page-hero__desc">
+        一所工科见长的学校，学习的方式很具体：把公式推完，把代码跑通，把实验做出来。
+        这里的浪漫，是深夜里那句"终于成了"。
+      </p>
+    </div>
+  </section>
+
+  <!-- 图书馆 -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <figure class="split__media reveal">
+          <img src="images/library_lobby.jpg" alt="图书馆大厅的「新书驿站」：木质书台、绿植与打蜡的水磨石地面">
+          <figcaption>新书驿站 · 进门先看一眼有没有新到的书</figcaption>
+        </figure>
+        <div class="reveal" data-d="1">
+          <div class="chapter">
+            <span class="chapter__no">01</span>
+            <span class="chapter__en">Library</span>
+          </div>
+          <h2 class="h2">图书馆的灯，<br><em>是校园的坐标</em></h2>
+          <p class="lead" style="margin-top:26px">
+            进门刷卡，书包过闸机，先在大厅的"新书驿站"翻两本刚到的新书，
+            再找一张空桌坐下。灯一开，世界就变小了，小到只剩面前这一页纸。
+          </p>
+          <div class="prose" style="margin-top:22px">
+            <p>
+              图书馆是喻园最公平的地方。不管你是大一还是研三，座位都靠抢，
+              空调都一样冷，闭馆音乐响起时都得收拾东西走人。
+            </p>
+            <p>
+              考试周的自习室会亮到很晚。桌上堆着咖啡杯、草稿纸和没吃完的面包，
+              有人趴在书上睡着，有人在走廊里小声背概念。
+            </p>
+          </div>
+          <div class="chips" style="margin-top:26px">
+            <span class="chip">开馆即入</span>
+            <span class="chip">占座文化</span>
+            <span class="chip">闭馆音乐</span>
+            <span class="chip">预约系统</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三个学习场景 -->
+  <section class="section section--paper2">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">02</span>
+            <span class="chapter__en">Places</span>
+          </div>
+          <h2 class="h2">三个地方，<em>三种专注</em></h2>
+        </div>
+        <p class="reveal" data-d="1">教室、图书馆、实验室——学习在不同的空间里，有不同的形状。</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="images/hall.jpg" alt="老教学楼门厅：高挑的穹顶、枝形吊灯与磨石子立柱">
+            <span class="card__tag">教学楼</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">穿过门厅去上课</h3>
+            <p class="card__text">
+              高挑的穹顶下挂着一盏老吊灯，磨石子地面被一届届学生踩得发亮。
+              早上八点，门厅里全是赶课的脚步声，谁也不想迟到。
+            </p>
+            <div class="card__meta"><span>课堂</span><span>01</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1">
+          <div class="card__media">
+            <img src="images/study.jpg" alt="图书馆内景">
+            <span class="card__tag">图书馆</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">靠窗的位置最好</h3>
+            <p class="card__text">
+              下午四点，光斜斜地落在桌面上。写完一整道大题抬起头，发现窗外已经变成橘色，
+              那种满足感很难形容。
+            </p>
+            <div class="card__meta"><span>自习</span><span>02</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2">
+          <div class="card__media">
+            <img src="images/workshop.jpg" alt="工程训练中心的数控铣削车间，机床与操作台排成两列">
+            <span class="card__tag">实验室</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">数据不会说谎</h3>
+            <p class="card__text">
+              焊板子、调参数、改代码。失败了十七次，第十八次波形终于对了，
+              整组人围着屏幕笑出声。
+            </p>
+            <div class="card__meta"><span>实践</span><span>03</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 通关指南 -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="chapter">
+            <span class="chapter__no">03</span>
+            <span class="chapter__en">Survival Guide</span>
+          </div>
+          <h2 class="h2">一份<em>不严肃的通关指南</em></h2>
+          <div class="steps" style="margin-top:34px">
+            <div class="step">
+              <div>
+                <h4>先学会提问</h4>
+                <p>把"我不会"拆成"我卡在哪一步"。问题越具体，得到的答案越有用。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>把大作业拆成小块</h4>
+                <p>四周的任务，第一周就开始做的人，最后一周都在睡觉。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>找一个能一起自习的人</h4>
+                <p>不是互相监督，而是有人陪你把时间坐实。沉默的陪伴最有效。</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>允许自己不完美</h4>
+                <p>绩点重要，但比绩点更重要的是，你还愿意对某个问题感到好奇。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figure class="split__media reveal" data-d="1">
+          <img src="images/lab.jpg" alt="学生们在实验室里合作">
+          <figcaption>实验室 · 一个人做不完的事，一群人能做完</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结语 -->
+  <section class="section section--tight section--paper2">
+    <div class="container container--narrow">
+      <div class="quote reveal">
+        <p class="quote__text">
+          "所谓学会，不是记住了答案，<br>而是终于有勇气面对一个没有答案的问题。"
+        </p>
+        <p class="quote__from">—— 喻园日记 · 第三章手记</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px" class="reveal">
+        <a class="btn btn--dark" href="scenery.html">下一章：风物志 <span class="btn__arrow">→</span></a>
+        <a class="btn btn--ghost" href="food.html" style="border-color:var(--line);color:var(--ink-soft)">回看舌尖喻园</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark">喻</span>
+            <span class="brand__text">
+              <span class="brand__name">喻园日记</span>
+              <span class="brand__sub">HUST Campus Life</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            一份关于华中科技大学校园生活的图文记录。<br>
+            湖北 · 武汉 · 珞喻路 1037 号
+          </p>
+        </div>
+        <div>
+          <h4>章节</h4>
+          <div class="footer__links">
+            <a href="life.html">校园生活</a>
+            <a href="food.html">舌尖喻园</a>
+            <a href="study.html">学在喻园</a>
+          </div>
+        </div>
+        <div>
+          <h4>更多</h4>
+          <div class="footer__links">
+            <a href="scenery.html">风物志</a>
+            <a href="clubs.html">社团活动</a>
+            <a href="index.html">返回首页</a>
+          </div>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <p class="footer__desc" style="margin-top:0">
+            网页设计与制作：个人作业作品<br>
+            使用 HTML / CSS / JavaScript 手写完成<br>
+            配图：校园实拍 + AI 生成示意
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 喻园日记 · 课程作业</span>
+        <span>Designed &amp; Built with HTML · CSS · JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
